@@ -16,6 +16,13 @@
           <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white">
           </div>
     </div>
+    <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=wuseok-j&utm_content=farm">
+<img
+  src="https://render.gitanimals.org/farms/wuseok-j"
+  width="600"
+  height="300"
+/>
+</a>
     <div style="text-align: left;">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me </h2> <br> 
     <div style="text-align: left;"> <a href=mailto:dnfladntjr0929@gmail.com> <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=Gmail&logoColor=white&link=mailto:dnfladntjr0929@gmail.com"> </a>
